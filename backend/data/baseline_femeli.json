@@ -1,0 +1,116 @@
+{
+  "symbol": "فملی",
+  "company_name_fa": "ملی صنایع مس ایران",
+  "company_name_en": "National Iranian Copper Industries Co. (NICICO)",
+  "isin": "IRO1MSMI0001",
+  "tsetmc_ins_code": "35425587644337450",
+  "as_of_timestamp": "2026-12-09T18:53:36+03:30",
+  "market_data": {
+    "market_price_irr": "28760",
+    "last_trade_price_irr": "28840",
+    "total_shares": "1440000000000",
+    "ttm_eps_irr": "2083",
+    "sector_pe": "12.46"
+  },
+  "default_inputs": {
+    "fx_rate_irr": "2000000",
+    "lme_copper_usd": "12150",
+    "total_sales_ton": "480000",
+    "export_share_pct": "45.0",
+    "cogs_inflation_pct": "35.0",
+    "royalty_rate_pct": "7.0",
+    "target_pe": "8.0"
+  },
+  "slider_bounds": {
+    "fx_rate_irr": { "min": "1200000", "max": "3200000", "step": "25000" },
+    "lme_copper_usd": { "min": "8000", "max": "16500", "step": "100" },
+    "total_sales_ton": { "min": "300000", "max": "650000", "step": "5000" },
+    "export_share_pct": { "min": "15", "max": "85", "step": "1" },
+    "cogs_inflation_pct": { "min": "15", "max": "75", "step": "1" },
+    "royalty_rate_pct": { "min": "3", "max": "15", "step": "0.5" },
+    "target_pe": { "min": "4.0", "max": "16.0", "step": "0.25" }
+  },
+  "cost_and_pricing_model": {
+    "domestic_lme_factor": "0.94",
+    "export_lme_factor": "0.90",
+    "baseline_sales_ton": "480000",
+    "base_fixed_cogs_b_irr": "600000",
+    "base_variable_cogs_b_irr": "1250000",
+    "base_fixed_sga_b_irr": "150000",
+    "sga_variable_pct": "3.5",
+    "domestic_tax_rate_pct": "22.5",
+    "export_tax_rate_pct": "8.0"
+  },
+  "historical_bounds": {
+    "pe_min": "5.0",
+    "pe_max": "13.5",
+    "pe_median": "8.5",
+    "gross_margin_min_pct": "48.0",
+    "gross_margin_max_pct": "76.0",
+    "net_margin_min_pct": "32.0",
+    "net_margin_max_pct": "60.0",
+    "fx_rate_min_irr": "1400000",
+    "fx_rate_max_irr": "2800000",
+    "lme_copper_min_usd": "9000",
+    "lme_copper_max_usd": "14500",
+    "royalty_min_pct": "4.0",
+    "royalty_max_pct": "12.0",
+    "cogs_inflation_min_pct": "20.0",
+    "cogs_inflation_max_pct": "55.0"
+  },
+  "presets": {
+    "bear": {
+      "label_fa": "بدبینانه",
+      "description_fa": "اصلاح قیمت جهانی مس، کاهش نرخ دلار تسعیر، فشار تورم هزینه و افزایش حقوق دولتی",
+      "inputs": {
+        "fx_rate_irr": "1750000",
+        "lme_copper_usd": "10600",
+        "total_sales_ton": "445000",
+        "export_share_pct": "40.0",
+        "cogs_inflation_pct": "44.0",
+        "royalty_rate_pct": "8.5",
+        "target_pe": "6.5"
+      }
+    },
+    "base": {
+      "label_fa": "پایه",
+      "description_fa": "مفروضات متعادل بر اساس نرخ حواله مرکز مبادله (~۲۰۰ هزار تومان)، مس LME جاری و عملکرد ۱۴۰۵",
+      "inputs": {
+        "fx_rate_irr": "2000000",
+        "lme_copper_usd": "12150",
+        "total_sales_ton": "480000",
+        "export_share_pct": "45.0",
+        "cogs_inflation_pct": "35.0",
+        "royalty_rate_pct": "7.0",
+        "target_pe": "8.0"
+      }
+    },
+    "bull": {
+      "label_fa": "خوشبینانه",
+      "description_fa": "رشد مس جهانی، تداوم رشد نرخ ارز تجاری، افزایش تناژ فروش و تعدیل نرخ حقوق دولتی",
+      "inputs": {
+        "fx_rate_irr": "2250000",
+        "lme_copper_usd": "12900",
+        "total_sales_ton": "520000",
+        "export_share_pct": "52.0",
+        "cogs_inflation_pct": "32.0",
+        "royalty_rate_pct": "6.0",
+        "target_pe": "9.5"
+      }
+    }
+  },
+  "codal_reference_rows": [
+    {
+      "product_name": "فروش داخلی معادل کاتد مس",
+      "quantity_ton": "264000",
+      "unit_price_irr": "22842272727",
+      "reported_revenue_irr": "6030360000000000"
+    },
+    {
+      "product_name": "فروش صادراتی معادل کاتد و محصولات",
+      "quantity_ton": "216000",
+      "unit_price_irr": "21870000000",
+      "reported_revenue_irr": "4723920000000000"
+    }
+  ]
+}

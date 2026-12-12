@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Vazirmatn", Tahoma, "Segoe UI", sans-serif;
+  }
+
+  body {
+    background-color: #060b16;
+    background-image:
+      radial-gradient(circle at 12% 0%, rgba(16, 185, 129, 0.08), transparent 36%),
+      radial-gradient(circle at 88% 4%, rgba(56, 189, 248, 0.08), transparent 34%);
+    min-height: 100vh;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom institutional slider appearance */
+input[type="range"].fin-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #1e293b;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].fin-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #10b981;
+  border: 2px solid #060b16;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.35);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type="range"].fin-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  background: #34d399;
+}
+
+input[type="range"].fin-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #10b981;
+  border: 2px solid #060b16;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.35);
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #060b16;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
